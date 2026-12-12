@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#f8f9fa">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Appointment Statistics"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#0066cc"
+        android:layout_marginBottom="32dp" />
+
+    <TextView
+        android:id="@+id/totalAppointmentsText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Appointments: 0"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:background="@android:color/white"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/avgAgeText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Average Patient Age: 0.0"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:background="@android:color/white"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/maleCountText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Male Patients: 0"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:background="@android:color/white"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/femaleCountText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Female Patients: 0"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:background="@android:color/white"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/backBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back to Appointments"
+        android:padding="12dp" />
+
+</LinearLayout>
